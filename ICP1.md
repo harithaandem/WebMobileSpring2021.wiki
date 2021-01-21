@@ -1,0 +1,1 @@
+Setting up GIT and IDE
