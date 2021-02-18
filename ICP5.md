@@ -62,7 +62,7 @@ Any todo that is completed can be struck by clicking on it which tells it is don
 
 ### HTML:
 
-![](https://user-images.githubusercontent.com/36616708/108305898-a137da00-7170-11eb-8510-ade8df27dee9.png)
+![](https://user-images.githubusercontent.com/36616708/108314499-9df81a80-717f-11eb-8ae6-97b31194b854.png)
 
 ### CSS:
 
@@ -77,17 +77,17 @@ By using the import and including that package names in the imports and provider
 
 Processing the existing developed DateTime picker input, I have used it and set up the counter for the events.
 
-![](https://user-images.githubusercontent.com/36616708/108305929-af85f600-7170-11eb-956b-922fd00bc1d2.png)
+![](https://user-images.githubusercontent.com/36616708/108314505-9fc1de00-717f-11eb-835e-d2d4dc0da9ea.png)
 
 ## OUTPUT
 
 On initial Load.
-![](https://user-images.githubusercontent.com/36616708/108305935-b44aaa00-7170-11eb-81c1-798cea557b2e.png)
+![](https://user-images.githubusercontent.com/36616708/108314665-e3b4e300-717f-11eb-99a4-20be0368d877.png)
 
 The user can select the date from the picker and set the counter up.
-![](https://user-images.githubusercontent.com/36616708/108305942-b6ad0400-7170-11eb-9546-f97475e8f59c.png)
+![](https://user-images.githubusercontent.com/36616708/108314494-9c2e5700-717f-11eb-8993-27b018b46fe3.png)
 
 The generated new event timer is shown.
-![](https://user-images.githubusercontent.com/36616708/108305931-b280e680-7170-11eb-8d33-fb435b06e1a0.png)
+![](https://user-images.githubusercontent.com/36616708/108314487-99cbfd00-717f-11eb-9b05-179052d8f1e9.png)
 
 
