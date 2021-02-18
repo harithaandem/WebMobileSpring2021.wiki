@@ -73,7 +73,7 @@ Any todo that is completed can be struck by clicking on it which tells it is don
 I have used the material DateTime picker for selecting the event date for setting up the counter.
 By using the import and including that package names in the imports and providers will allow us to use the component that is developed.
 
-![](https://user-images.githubusercontent.com/36616708/108305917-aac14200-7170-11eb-9a64-40040e4227ee.png)
+![](https://user-images.githubusercontent.com/36616708/108314850-2bd40580-7180-11eb-926a-922f409120cc.png)
 
 Processing the existing developed DateTime picker input, I have used it and set up the counter for the events.
 
