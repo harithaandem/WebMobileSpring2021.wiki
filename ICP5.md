@@ -68,18 +68,26 @@ Any todo that is completed can be struck by clicking on it which tells it is don
 
 ![](https://user-images.githubusercontent.com/36616708/108305911-a85ee800-7170-11eb-990a-0471c455b13e.png)
 
-### TYPE SCRIPT:
+### TYPESCRIPT:
+
+I have used the material DateTime picker for selecting the event date for setting up the counter.
+By using the import and including that package names in the imports and providers will allow us to use the component that is developed.
 
 ![](https://user-images.githubusercontent.com/36616708/108305917-aac14200-7170-11eb-9a64-40040e4227ee.png)
+
+Processing the existing developed DateTime picker input, I have used it and set up the counter for the events.
 
 ![](https://user-images.githubusercontent.com/36616708/108305929-af85f600-7170-11eb-956b-922fd00bc1d2.png)
 
 ## OUTPUT
 
+On initial Load.
 ![](https://user-images.githubusercontent.com/36616708/108305935-b44aaa00-7170-11eb-81c1-798cea557b2e.png)
 
+The user can select the date from the picker and set the counter up.
 ![](https://user-images.githubusercontent.com/36616708/108305942-b6ad0400-7170-11eb-9546-f97475e8f59c.png)
 
+The generated new event timer is shown.
 ![](https://user-images.githubusercontent.com/36616708/108305931-b280e680-7170-11eb-8d33-fb435b06e1a0.png)
 
 
