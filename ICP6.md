@@ -1,10 +1,7 @@
 # ICP6
 
-***
-
 # WEB AND MOBILE PROGRAMMING
 
-***
 
 ## Introduction:
 
