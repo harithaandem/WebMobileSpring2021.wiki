@@ -88,7 +88,11 @@ This variable is bonded to HTML elements using ngFor, I have generated the list 
 
 ![](https://user-images.githubusercontent.com/36616708/109101967-617f6e00-76ed-11eb-9b9e-5386031c5fed.png)
 
+The user can navigate directly to the maps on click to view the distance.
+
 ![](https://user-images.githubusercontent.com/36616708/109101968-617f6e00-76ed-11eb-95ab-a716fff4141e.png)
+
+The user can navigate by clicking on the link to view the recipe.
 
 ![](https://user-images.githubusercontent.com/36616708/109101970-62180480-76ed-11eb-8aa3-1a1637a70d4e.png)
 
