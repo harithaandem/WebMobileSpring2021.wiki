@@ -48,6 +48,7 @@ for the complete data to get displayed.
 ## Angular Code
 
 ### Books
+Adding books is done using the details taken from the user and making an API call to add the book to the database.
 
 ![](https://user-images.githubusercontent.com/36616708/109911161-2c37ca80-7c6f-11eb-840c-b1f06698219a.png)
 
@@ -57,9 +58,10 @@ for the complete data to get displayed.
 
 ![](https://user-images.githubusercontent.com/36616708/109911245-4ffb1080-7c6f-11eb-91c2-625c1106c15f.png)
 
-The books and adding a new book is already been implemented, and the task is to implement the delete and update the books.
-
 ### Edit the Details of the Book
+
+The details of the book are fetched on ngOnInit() lifecycle method and shown to the user and the user can 
+edit the details and hit on save to update the details of that book.
 
 ![](https://user-images.githubusercontent.com/36616708/109911417-af592080-7c6f-11eb-8e9e-e6d254f11c06.png)
 
@@ -75,8 +77,14 @@ The books and adding a new book is already been implemented, and the task is to 
 
 ### Delete a book
 
+Deleting a book is done using the id that is fetched from the URL by matching the params. As id is unique 
+the book is deleted using it.
+
 ![](https://user-images.githubusercontent.com/36616708/109911768-4cb45480-7c70-11eb-94da-b9821c0e087a.png)
 
 ![](https://user-images.githubusercontent.com/36616708/109911830-6b1a5000-7c70-11eb-9721-e61eed050a72.png)
 
 ![](https://user-images.githubusercontent.com/36616708/109911841-6eadd700-7c70-11eb-8060-13995365a453.png)
+
+
+Thank you!!!
