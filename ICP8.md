@@ -17,9 +17,13 @@
 
 ### View : Login Screen Code
 
+There are two text fields where the user can enter the details and can login to the application. 
+
 ![](https://user-images.githubusercontent.com/36616708/111573833-41395100-8779-11eb-8c5b-1b27969dc12f.png)
 
 ### Welcome Screen:(Logout) 
+
+The user enters to the welcome screen and can logout from the application by clicking on Logout button.
 
 ![](https://user-images.githubusercontent.com/36616708/111573923-73e34980-8779-11eb-9eb6-c4e90cc977a6.png)
 
