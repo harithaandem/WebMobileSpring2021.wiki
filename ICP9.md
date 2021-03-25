@@ -15,6 +15,17 @@
 5. When clicked on the 'GO TO ORDER' button, the screen should navigate back to the order screen.
 6. When clicked on the 'ORDER' button, the option to send an email with the summary of the order should be displayed as follows.
 
+## Main Activity Code
+
+This app is developed with all the basic features that would be needed for ordering a Pizza.
+
+* Size of the Pizza
+* Toppings
+* Type of Crust
+* Quantity
+
+I have used Checkboxes, Radio buttons, Increment and decrement buttons for implementing the above mentioned features.
+
 ![](https://user-images.githubusercontent.com/36616708/112411931-a8ac4f00-8ceb-11eb-9932-04ba469f45cb.png)
 
 ![](https://user-images.githubusercontent.com/36616708/112412007-cd082b80-8ceb-11eb-8359-d47249b165b2.png)
