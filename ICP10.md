@@ -67,4 +67,6 @@ API endpoint: https://earthquake.usgs.gov/fdsnws/event/1/
 
 ![](https://user-images.githubusercontent.com/36616708/113960235-cbf5f480-97e9-11eb-802f-320a4316d161.png)
 
+![](https://user-images.githubusercontent.com/36616708/113960391-0c557280-97ea-11eb-9e28-308beee60462.png)
+
 Thank you !!!
