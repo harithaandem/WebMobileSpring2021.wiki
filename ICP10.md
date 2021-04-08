@@ -45,3 +45,26 @@ API endpoint: https://earthquake.usgs.gov/fdsnws/event/1/
 
 ![](https://user-images.githubusercontent.com/36616708/113958917-833d3c00-97e7-11eb-85c8-bea0c9d7efb2.png)
 
+### TODO:4 Create a new intent to view the earthquake URI. Send the intent to launch a new activity.
+
+![](https://user-images.githubusercontent.com/36616708/113959098-dc0cd480-97e7-11eb-9cfe-c103570e3128.png)
+
+### TODO: 5 Adding internet permission to the application to get the data from remote api.
+
+![](https://user-images.githubusercontent.com/36616708/113959148-fba3fd00-97e7-11eb-9b19-004c70a1d832.png)
+
+### Layouts:
+
+![](https://user-images.githubusercontent.com/36616708/113959306-3ad24e00-97e8-11eb-8280-77eb47b832b9.png)
+
+![](https://user-images.githubusercontent.com/36616708/113959458-897fe800-97e8-11eb-8bfc-0a50743be5ec.png)
+
+![](https://user-images.githubusercontent.com/36616708/113959636-da8fdc00-97e8-11eb-8c5b-585a26b2544f.png)
+
+### OUTPUT:
+
+![](https://user-images.githubusercontent.com/36616708/113960092-8802ef80-97e9-11eb-9404-5f717b611cfc.png)
+
+![](https://user-images.githubusercontent.com/36616708/113960235-cbf5f480-97e9-11eb-802f-320a4316d161.png)
+
+Thank you !!!
