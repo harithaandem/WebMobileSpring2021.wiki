@@ -7,6 +7,10 @@
 * Hint: Use Location service and Geocoder classes to complete the task
 * Reference: https://developers.google.com/maps/documentation/android-api/current-place-tutorial
 
+![](https://user-images.githubusercontent.com/36616708/114824455-83f74480-9d8a-11eb-88d0-22c4fcbd6570.png)
+
+![](https://user-images.githubusercontent.com/36616708/114824608-c4ef5900-9d8a-11eb-97e4-40fc10cc7a0e.png)
+
 -> LocationManager Package is used for location Framework i.e fetches the world map to the activity.
 -> LocationProvider Package is used to find the users last location.
 
