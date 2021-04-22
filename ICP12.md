@@ -11,7 +11,7 @@ Add the following functionality to the app:
 
 ![](https://user-images.githubusercontent.com/36616708/115655890-c6c09b80-a2f9-11eb-8ba4-8869b162ed29.png)
 
-![](https://user-images.githubusercontent.com/36616708/115655966-ee176880-a2f9-11eb-8505-3a767ee9c476.png
+![](https://user-images.githubusercontent.com/36616708/115655966-ee176880-a2f9-11eb-8505-3a767ee9c476.png)
 
 ![](https://user-images.githubusercontent.com/36616708/115656072-1e5f0700-a2fa-11eb-8670-9de653682c3c.png)
 
