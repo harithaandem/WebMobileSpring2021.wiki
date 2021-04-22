@@ -31,6 +31,10 @@ Add the following functionality to the app:
 * Log out
 * Delete feature
 
+-> Sign up to Firebase account using Gmail and create an project for using the database.
+
+![](https://user-images.githubusercontent.com/36616708/115658112-be6a5f80-a2fd-11eb-8811-41cd982547f3.png)
+
 ![](https://user-images.githubusercontent.com/36616708/115656653-2a979400-a2fb-11eb-8785-9cad82d5b590.png)
 
 ![](https://user-images.githubusercontent.com/36616708/115656816-79452e00-a2fb-11eb-88da-9276be1b70ee.png)
