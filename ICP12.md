@@ -5,8 +5,9 @@
 ### SQLite 
 
 Add the following functionality to the app:
-•deleting employee or employer details
-•Updating employee details
+
+* deleting employee or employer details
+* Updating employee details
 
 ![](https://user-images.githubusercontent.com/36616708/115655890-c6c09b80-a2f9-11eb-8ba4-8869b162ed29.png)
 
@@ -25,10 +26,10 @@ Add the following functionality to the app:
 ![](https://user-images.githubusercontent.com/36616708/115656200-5ebe8500-a2fa-11eb-945b-1b5610a69285.png)
 
 ### Firebase:
-1.Open the use case 'Firebase'provided in source code and understand how the control flows from source code to UI
-2.Add  the following functionalities to the app:
-•Log out
-•Delete feature
+* Open the use case 'Firebase'provided in source code and understand how the control flows from source code to UI
+* Add  the following functionalities to the app:
+* Log out
+* Delete feature
 
 ![](https://user-images.githubusercontent.com/36616708/115656653-2a979400-a2fb-11eb-8785-9cad82d5b590.png)
 
@@ -36,9 +37,12 @@ Add the following functionality to the app:
 
 ![](https://user-images.githubusercontent.com/36616708/115656933-ad205380-a2fb-11eb-8936-4ce6f175ea92.png)
 
+### OUTPUT:
+
 ![](https://user-images.githubusercontent.com/36616708/115657092-ef499500-a2fb-11eb-8f4c-a94472ddacec.png)
 
 ![](https://user-images.githubusercontent.com/36616708/115657321-46e80080-a2fc-11eb-80d5-416b8a330830.png)
 
 ![](https://user-images.githubusercontent.com/36616708/115657506-9dedd580-a2fc-11eb-81f3-a4cb06d77a20.png)
 
+Thank you!!!
