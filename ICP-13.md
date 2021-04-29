@@ -4,14 +4,14 @@
 In this, we have learned about Text to Speech and Speech to Text in Andriod Applications.
 Create a Medical AssistantApplication in the following steps.
 
-> Use the layout given in the second use case speech to text.
-> As soon as the app opens,it should say hello
-> Then the user clicks on the mic button to say hello
-> Once the user said hello,the app should speak,"what is your name?"
-> Then the user clicks on the mic button to say, "My name is"+<your name>
-> Extract the name of the user and then save it as editor level.
-> Also, show the name on the screen 
-> When the user asks the following questions, appropriate answers should be given.
+*  Use the layout given in the second use case speech to text.
+*  As soon as the app opens,it should say hello
+*  Then the user clicks on the mic button to say hello
+*  Once the user said hello,the app should speak,"what is your name?"
+*  Then the user clicks on the mic button to say, "My name is"+<your name>
+*  Extract the name of the user and then save it as editor level.
+*  Also, show the name on the screen 
+*  When the user asks the following questions, appropriate answers should be given.
 
 ![](https://user-images.githubusercontent.com/36616708/116499644-49a1a300-a872-11eb-90cf-3fd27e62650c.png)
 
